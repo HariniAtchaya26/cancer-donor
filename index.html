@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HopeAid - Donation Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>HopeAid — Donation Dashboard</h1>
+  <button onclick="exportCSV()">Export CSV</button>
+</header>
+
+<section class="cards">
+  <div class="card">
+    <p>Total Donations</p>
+    <h2 id="totalAmount">₹0</h2>
+  </div>
+  <div class="card">
+    <p>Total Donors</p>
+    <h2 id="totalDonors">0</h2>
+  </div>
+  <div class="card">
+    <p>Average Donation</p>
+    <h2 id="avgDonation">₹0</h2>
+  </div>
+</section>
+
+<section class="form-section">
+  <h2>Add Donation</h2>
+  <input type="text" id="donorName" placeholder="Donor Name">
+  <input type="number" id="donationAmount" placeholder="Amount ₹">
+  <input type="date" id="donationDate">
+  <button onclick="addDonation()">Add Donation</button>
+</section>
+
+<section class="table-section">
+  <h2>Donation History</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Amount</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</section>
+
+<script src="add.js"></script>
+</body>
+</html>
